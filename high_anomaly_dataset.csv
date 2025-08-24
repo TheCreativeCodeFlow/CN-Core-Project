@@ -1,0 +1,142 @@
+timestamp,session_id,src,dst,event,meta
+1755707496.8605433,rst_attack_anomaly_35,192.168.1.12,192.168.1.101,syn,
+1755707496.9080627,rst_attack_anomaly_35,192.168.1.101,192.168.1.12,syn_ack,
+1755707496.9467006,rst_attack_anomaly_35,192.168.1.12,192.168.1.101,ack,
+1755707497.0071268,rst_attack_anomaly_35,192.168.1.12,192.168.1.101,data,"{'packet_id': 1, 'size': 411}"
+1755707497.0667684,rst_attack_anomaly_35,192.168.1.12,192.168.1.101,rst,"{'anomaly': 'rst_attack', 'attack_type': 'connection_reset'}"
+1755707497.201958,rst_attack_anomaly_43,192.168.1.13,10.0.0.102,syn,
+1755707497.2742157,rst_attack_anomaly_43,10.0.0.102,192.168.1.13,syn_ack,
+1755707497.3288813,rst_attack_anomaly_43,192.168.1.13,10.0.0.102,ack,
+1755707497.3689077,rst_attack_anomaly_43,192.168.1.13,10.0.0.102,data,"{'packet_id': 1, 'size': 1400}"
+1755707497.433962,rst_attack_anomaly_43,192.168.1.13,10.0.0.102,rst,"{'anomaly': 'rst_attack', 'attack_type': 'connection_reset'}"
+1755707497.5507443,normal_session_31,10.0.0.11,192.168.1.100,syn,
+1755707497.6494832,normal_session_31,192.168.1.100,10.0.0.11,syn_ack,
+1755707497.7316434,normal_session_31,10.0.0.11,192.168.1.100,ack,
+1755707497.7868814,normal_session_31,10.0.0.11,192.168.1.100,data,"{'packet_id': 1, 'size': 487}"
+1755707497.8639944,normal_session_31,10.0.0.11,192.168.1.100,data,"{'packet_id': 2, 'size': 422}"
+1755707497.9614263,normal_session_31,10.0.0.11,192.168.1.100,data,"{'packet_id': 3, 'size': 1210}"
+1755707498.046282,normal_session_31,10.0.0.11,192.168.1.100,data,"{'packet_id': 4, 'size': 1493}"
+1755707498.1051505,normal_session_31,10.0.0.11,192.168.1.100,data,"{'packet_id': 5, 'size': 1040}"
+1755707498.1800034,normal_session_31,10.0.0.11,192.168.1.100,fin,
+1755707498.2709153,normal_session_31,192.168.1.100,10.0.0.11,ack,
+1755707498.6413774,normal_session_28,192.168.1.17,172.16.0.11,syn,
+1755707498.6715813,normal_session_28,172.16.0.11,192.168.1.17,syn_ack,
+1755707498.759119,normal_session_28,192.168.1.17,172.16.0.11,ack,
+1755707498.8419323,normal_session_28,192.168.1.17,172.16.0.11,data,"{'packet_id': 1, 'size': 773}"
+1755707498.938348,normal_session_28,192.168.1.17,172.16.0.11,fin,
+1755707498.958222,normal_session_28,172.16.0.11,192.168.1.17,ack,
+1755707500.2912712,duplicate_syn_anomaly_36,192.168.1.12,192.168.1.101,syn,
+1755707500.3332322,duplicate_syn_anomaly_36,192.168.1.12,192.168.1.101,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 1}"
+1755707500.35535,duplicate_syn_anomaly_36,192.168.1.12,192.168.1.101,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 2}"
+1755707500.3674123,early_data_anomaly_32,192.168.1.17,10.0.0.102,syn,
+1755707500.438629,duplicate_syn_anomaly_36,192.168.1.101,192.168.1.12,syn_ack,
+1755707500.4611664,early_data_anomaly_32,192.168.1.17,10.0.0.102,data,"{'packet_id': 1, 'size': 972, 'anomaly': 'early_data'}"
+1755707500.488835,early_data_anomaly_32,10.0.0.102,192.168.1.17,syn_ack,
+1755707500.512204,early_data_anomaly_32,192.168.1.17,10.0.0.102,ack,
+1755707500.562996,normal_session_25,10.0.0.10,192.168.1.100,syn,
+1755707500.6478834,normal_session_25,192.168.1.100,10.0.0.10,syn_ack,
+1755707500.6478965,early_data_anomaly_40,192.168.1.15,192.168.1.102,syn,
+1755707500.6864924,early_data_anomaly_40,192.168.1.15,192.168.1.102,data,"{'packet_id': 1, 'size': 1464, 'anomaly': 'early_data'}"
+1755707500.6939108,normal_session_25,10.0.0.10,192.168.1.100,ack,
+1755707500.7031286,early_data_anomaly_40,192.168.1.102,192.168.1.15,syn_ack,
+1755707500.7273686,early_data_anomaly_40,192.168.1.15,192.168.1.102,ack,
+1755707500.788839,normal_session_25,10.0.0.10,192.168.1.100,data,"{'packet_id': 1, 'size': 383}"
+1755707500.8284411,normal_session_29,192.168.1.14,192.168.1.102,syn,
+1755707500.8726888,normal_session_25,10.0.0.10,192.168.1.100,data,"{'packet_id': 2, 'size': 901}"
+1755707500.8951855,normal_session_29,192.168.1.102,192.168.1.14,syn_ack,
+1755707500.9129417,normal_session_30,192.168.1.12,172.16.0.12,syn,
+1755707500.9170644,normal_session_29,192.168.1.14,192.168.1.102,ack,
+1755707500.9530485,normal_session_30,172.16.0.12,192.168.1.12,syn_ack,
+1755707500.9591243,normal_session_25,10.0.0.10,192.168.1.100,data,"{'packet_id': 3, 'size': 1193}"
+1755707500.9644563,normal_session_29,192.168.1.14,192.168.1.102,data,"{'packet_id': 1, 'size': 1443}"
+1755707500.9984636,normal_session_30,192.168.1.12,172.16.0.12,ack,
+1755707501.0205457,normal_session_29,192.168.1.14,192.168.1.102,data,"{'packet_id': 2, 'size': 745}"
+1755707501.0361674,normal_session_25,10.0.0.10,192.168.1.100,data,"{'packet_id': 4, 'size': 490}"
+1755707501.0785346,duplicate_syn_anomaly_37,192.168.1.14,10.0.0.101,syn,
+1755707501.0879393,normal_session_24,10.0.0.10,192.168.1.100,syn,
+1755707501.091567,normal_session_30,192.168.1.12,172.16.0.12,data,"{'packet_id': 1, 'size': 1281}"
+1755707501.095853,normal_session_29,192.168.1.14,192.168.1.102,fin,
+1755707501.1166596,normal_session_25,10.0.0.10,192.168.1.100,fin,
+1755707501.1300924,duplicate_syn_anomaly_37,192.168.1.14,10.0.0.101,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 1}"
+1755707501.1766276,normal_session_24,192.168.1.100,10.0.0.10,syn_ack,
+1755707501.177241,normal_session_30,192.168.1.12,172.16.0.12,data,"{'packet_id': 2, 'size': 1249}"
+1755707501.1881747,normal_session_29,192.168.1.102,192.168.1.14,ack,
+1755707501.2001026,normal_session_25,192.168.1.100,10.0.0.10,ack,
+1755707501.2035546,duplicate_syn_anomaly_37,192.168.1.14,10.0.0.101,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 2}"
+1755707501.247725,normal_session_30,192.168.1.12,172.16.0.12,data,"{'packet_id': 3, 'size': 943}"
+1755707501.2707908,normal_session_24,10.0.0.10,192.168.1.100,ack,
+1755707501.2824826,duplicate_syn_anomaly_37,10.0.0.101,192.168.1.14,syn_ack,
+1755707501.3281624,normal_session_30,192.168.1.12,172.16.0.12,data,"{'packet_id': 4, 'size': 359}"
+1755707501.3400476,normal_session_24,10.0.0.10,192.168.1.100,data,"{'packet_id': 1, 'size': 212}"
+1755707501.3798997,normal_session_30,192.168.1.12,172.16.0.12,fin,
+1755707501.3998263,normal_session_24,10.0.0.10,192.168.1.100,data,"{'packet_id': 2, 'size': 813}"
+1755707501.4525657,normal_session_30,172.16.0.12,192.168.1.12,ack,
+1755707501.4738638,normal_session_24,10.0.0.10,192.168.1.100,fin,
+1755707501.5019324,normal_session_24,192.168.1.100,10.0.0.10,ack,
+1755707501.9819279,normal_session_23,10.0.0.10,172.16.0.10,syn,
+1755707502.0616822,normal_session_23,172.16.0.10,10.0.0.10,syn_ack,
+1755707502.141941,normal_session_23,10.0.0.10,172.16.0.10,ack,
+1755707502.172699,normal_session_23,10.0.0.10,172.16.0.10,data,"{'packet_id': 1, 'size': 571}"
+1755707502.2573147,normal_session_23,10.0.0.10,172.16.0.10,fin,
+1755707502.3512697,normal_session_23,172.16.0.10,10.0.0.10,ack,
+1755707502.4623024,normal_session_22,192.168.1.10,10.0.0.101,syn,
+1755707502.5003178,normal_session_22,10.0.0.101,192.168.1.10,syn_ack,
+1755707502.5380526,normal_session_22,192.168.1.10,10.0.0.101,ack,
+1755707502.6042876,normal_session_22,192.168.1.10,10.0.0.101,data,"{'packet_id': 1, 'size': 706}"
+1755707502.6906562,normal_session_22,192.168.1.10,10.0.0.101,fin,
+1755707502.699707,rst_attack_anomaly_38,192.168.1.12,192.168.1.101,syn,
+1755707502.7580516,rst_attack_anomaly_38,192.168.1.101,192.168.1.12,syn_ack,
+1755707502.7665331,normal_session_22,10.0.0.101,192.168.1.10,ack,
+1755707502.8474967,rst_attack_anomaly_38,192.168.1.12,192.168.1.101,ack,
+1755707502.8744855,rst_attack_anomaly_38,192.168.1.12,192.168.1.101,data,"{'packet_id': 1, 'size': 990}"
+1755707502.9353766,rst_attack_anomaly_38,192.168.1.12,192.168.1.101,rst,"{'anomaly': 'rst_attack', 'attack_type': 'connection_reset'}"
+1755707503.3467557,duplicate_syn_anomaly_44,192.168.1.16,172.16.0.10,syn,
+1755707503.4204133,duplicate_syn_anomaly_44,192.168.1.16,172.16.0.10,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 1}"
+1755707503.4843564,duplicate_syn_anomaly_44,192.168.1.16,172.16.0.10,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 2}"
+1755707503.5043468,missing_ack_anomaly_42,192.168.1.14,192.168.1.101,syn,
+1755707503.514416,missing_ack_anomaly_42,192.168.1.101,192.168.1.14,syn_ack,
+1755707503.521216,duplicate_syn_anomaly_44,172.16.0.10,192.168.1.16,syn_ack,
+1755707503.542928,missing_ack_anomaly_42,192.168.1.14,192.168.1.101,ack,
+1755707503.6261375,missing_ack_anomaly_42,192.168.1.14,192.168.1.101,data,"{'packet_id': 1, 'size': 768}"
+1755707503.712758,missing_ack_anomaly_42,192.168.1.14,192.168.1.101,fin,
+1755707504.0288498,early_data_anomaly_46,10.0.0.12,192.168.1.102,syn,
+1755707504.0809429,early_data_anomaly_46,10.0.0.12,192.168.1.102,data,"{'packet_id': 1, 'size': 1031, 'anomaly': 'early_data'}"
+1755707504.1360087,normal_session_26,192.168.1.13,192.168.1.100,syn,
+1755707504.1498253,normal_session_26,192.168.1.100,192.168.1.13,syn_ack,
+1755707504.157075,early_data_anomaly_46,192.168.1.102,10.0.0.12,syn_ack,
+1755707504.1854558,early_data_anomaly_46,10.0.0.12,192.168.1.102,ack,
+1755707504.1901672,normal_session_26,192.168.1.13,192.168.1.100,ack,
+1755707504.2139502,duplicate_syn_anomaly_41,192.168.1.12,10.0.0.102,syn,
+1755707504.250452,normal_session_26,192.168.1.13,192.168.1.100,data,"{'packet_id': 1, 'size': 1430}"
+1755707504.2878723,duplicate_syn_anomaly_41,192.168.1.12,10.0.0.102,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 1}"
+1755707504.3058112,duplicate_syn_anomaly_41,192.168.1.12,10.0.0.102,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 2}"
+1755707504.3204525,normal_session_26,192.168.1.13,192.168.1.100,fin,
+1755707504.352792,normal_session_26,192.168.1.100,192.168.1.13,ack,
+1755707504.3813615,duplicate_syn_anomaly_41,10.0.0.102,192.168.1.12,syn_ack,
+1755707504.603225,normal_session_27,192.168.1.12,172.16.0.12,syn,
+1755707504.6435788,normal_session_27,172.16.0.12,192.168.1.12,syn_ack,
+1755707504.6935294,normal_session_27,192.168.1.12,172.16.0.12,ack,
+1755707504.7733986,normal_session_27,192.168.1.12,172.16.0.12,data,"{'packet_id': 1, 'size': 292}"
+1755707504.85122,normal_session_27,192.168.1.12,172.16.0.12,data,"{'packet_id': 2, 'size': 1321}"
+1755707504.9210136,normal_session_27,192.168.1.12,172.16.0.12,data,"{'packet_id': 3, 'size': 1206}"
+1755707505.0026617,normal_session_27,192.168.1.12,172.16.0.12,data,"{'packet_id': 4, 'size': 579}"
+1755707505.0288124,missing_ack_anomaly_33,10.0.0.11,172.16.0.11,syn,
+1755707505.066861,normal_session_27,192.168.1.12,172.16.0.12,data,"{'packet_id': 5, 'size': 839}"
+1755707505.07617,early_data_anomaly_39,192.168.1.14,192.168.1.102,syn,
+1755707505.091225,missing_ack_anomaly_33,172.16.0.11,10.0.0.11,syn_ack,
+1755707505.1156087,early_data_anomaly_34,192.168.1.15,192.168.1.102,syn,
+1755707505.1396856,normal_session_27,192.168.1.12,172.16.0.12,fin,
+1755707505.1478705,duplicate_syn_anomaly_45,192.168.1.13,192.168.1.100,syn,
+1755707505.1584113,early_data_anomaly_39,192.168.1.14,192.168.1.102,data,"{'packet_id': 1, 'size': 549, 'anomaly': 'early_data'}"
+1755707505.1738966,missing_ack_anomaly_33,10.0.0.11,172.16.0.11,ack,
+1755707505.1872802,early_data_anomaly_34,192.168.1.15,192.168.1.102,data,"{'packet_id': 1, 'size': 486, 'anomaly': 'early_data'}"
+1755707505.2207081,early_data_anomaly_34,192.168.1.102,192.168.1.15,syn_ack,
+1755707505.2253366,normal_session_27,172.16.0.12,192.168.1.12,ack,
+1755707505.2337668,duplicate_syn_anomaly_45,192.168.1.13,192.168.1.100,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 1}"
+1755707505.2397223,early_data_anomaly_39,192.168.1.102,192.168.1.14,syn_ack,
+1755707505.2642517,missing_ack_anomaly_33,10.0.0.11,172.16.0.11,data,"{'packet_id': 1, 'size': 298}"
+1755707505.2680027,duplicate_syn_anomaly_45,192.168.1.13,192.168.1.100,syn,"{'anomaly': 'duplicate_syn', 'duplicate_count': 2}"
+1755707505.2957306,early_data_anomaly_34,192.168.1.15,192.168.1.102,ack,
+1755707505.299185,early_data_anomaly_39,192.168.1.14,192.168.1.102,ack,
+1755707505.3343596,duplicate_syn_anomaly_45,192.168.1.100,192.168.1.13,syn_ack,
+1755707505.3625793,missing_ack_anomaly_33,10.0.0.11,172.16.0.11,fin,
